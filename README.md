@@ -41,5 +41,5 @@ npm run build
 ```bash
 npm run preview
 ```
-![Website Screenshot](src/assets/images/screenshot.jpg)
-![Website Screenshot](public/screen.png)
+
+
